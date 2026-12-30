@@ -50,6 +50,12 @@ class Engineering(unittest.TestCase):
         self.assertIn("指定名称", agents.read_text(encoding="utf-8"))
         self.check()
 
+    def test_project_instructions_are_standalone(self):
+        templates = (p for p in (SKILL / "templates").rglob("*") if p.is_file())
+        for path in [self.root / "AGENTS.md", *templates]:
+            with self.subTest(path=path):
+                self.assertNotRegex(path.read_bytes(), rb"(?i)eng-(shape|verify|evolve)")
+
     def test_combined_preference_limit(self):
         prefs = self.root / "PREFERENCES.md"
         lines = "".join(f"{i}. 规则\n" for i in range(1, 16))

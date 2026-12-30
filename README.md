@@ -1,6 +1,6 @@
 # eng-skills
 
-给 AI 编程助手的三套工程技能。用一页 [AGENTS.md](skills/eng-evolve/templates/AGENTS.md) 告诉助手从哪里开始、哪些操作需要批准、改完怎么验收。具体步骤放在各自的 Skill 里，按需读取。
+给 AI 编程助手的三套工程技能。项目用一页 [AGENTS.md](skills/eng-evolve/templates/AGENTS.md) 写清从哪里开始、哪些操作需要批准、改完怎么验收。即使助手没安装这些技能，也能直接照做。安装后，助手可按任务选用下列技能，项目里无需写入技能名称。
 
 | 什么时候用 | Skill | 做什么 |
 | --- | --- | --- |
